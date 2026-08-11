@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Selenium / navegador
+chromedriver*
+geckodriver*
+
+# Pastas geradas nas demos de CMD
+bagunca/
+Imagens/
+Documentos/
+demo/
+teste/
+
+# Temporarios e sistema
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+desktop.ini
