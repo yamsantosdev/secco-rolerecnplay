@@ -30,7 +30,7 @@ Do "medo daquela tela preta" ao terminal de 2026 que conversa com IA. Aqui estã
 
 1. Rode `criar-bagunca.bat` antes de começar pra ter a pasta desorganizada pronta.
 2. No desafio, um voluntário organiza no mouse enquanto o terminal faz num comando (`organiza.bat` ou `move`/`ren` ao vivo).
-3. Feche mostrando o `gh copilot suggest` escrevendo comandos a partir de pedidos em português.
+3. Feche mostrando o `copilot` escrevendo comandos a partir de pedidos em português.
 
 O roteiro completo está em [demos/roteiro-demos.md](demos/roteiro-demos.md).
 

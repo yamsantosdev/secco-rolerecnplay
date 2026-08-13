@@ -9,6 +9,7 @@ Este repositório reúne as duas oficinas num lugar só:
 
 Cada pasta tem seu próprio README com os detalhes.
 
+> *"LIVE CLEAN. LIVE SECCO."*
 
 ## Como subir no GitHub
 

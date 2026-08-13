@@ -16,6 +16,7 @@ O projeto junta os três num fluxo só: **`scripts/emitir_nf_com_cep.py`**.
 
 ```
 oficina-python/
+├── oficina-python-secco.ipynb  (notebook pra apresentar, célula por célula)
 ├── dados/
 │   ├── login.html           (sistema de NF de mentira, roda local, sem internet)
 │   ├── NotasEmitir.xlsx      (planilha com os dados completos)
@@ -39,6 +40,8 @@ oficina-python/
    - `python scripts/emitir_nf_com_cep.py`
 
 O `login.html` abre sozinho pelo próprio script, você não precisa abrir nada na mão.
+
+Pra **apresentar**, o melhor é o notebook `oficina-python-secco.ipynb`: abra no VS Code e rode célula por célula (Shift+Enter). Cada etapa tem um texto explicando, e o resultado aparece logo abaixo de cada célula, ótimo pra plateia acompanhar.
 
 ## Plano B (se a máquina der problema)
 

@@ -64,8 +64,8 @@ doskey ll=dir                               :: cria um atalho (alias)
 ## IA no terminal (o futuro)
 
 ```bat
-gh copilot suggest "achar arquivos maiores que 100MB nesta pasta"
-gh copilot explain "netstat -ano"
+copilot -p "achar arquivos maiores que 100MB nesta pasta"
+copilot -p "explicar o comando netstat -ano"
 ```
 
-O `suggest` escreve o comando a partir do que você pede em português; o `explain` traduz um comando que você não conhece. (Precisa do GitHub CLI + assinatura do Copilot, veja o SETUP.md.)
+Você pede a tarefa em português e a Copilot CLI escreve (e até executa) o comando. Pra abrir o modo conversa, é só digitar `copilot`. (Precisa de um plano do GitHub Copilot, tem gratuito. Veja o SETUP.md.)

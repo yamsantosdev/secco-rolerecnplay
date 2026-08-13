@@ -26,34 +26,39 @@ winget install Starship.Starship
 
 Deixa o prompt colorido e cheio de informação (pasta, branch do git, etc.). Requer uma fonte "Nerd Font" pra mostrar os ícones, se não quiser complicar, pode pular na hora do palco.
 
-## 4. GitHub CLI + Copilot (a estrela do Ato 3)
+## 4. GitHub Copilot CLI (a estrela do Ato 3)
+
+A Copilot CLI agora é uma ferramenta própria (não é mais uma extensão do gh antigo). Instale assim:
 
 ```bat
-winget install GitHub.cli
+winget install GitHub.Copilot
 ```
 
-Feche e reabra o terminal, depois:
+Feche e reabra o terminal. Depois abra a ferramenta e faça login:
 
 ```bat
-gh auth login --web
-gh extension install github/gh-copilot --force
+copilot
 ```
 
-Teste:
+Dentro da sessão, digite `/login` e siga o navegador pra autenticar, e confirme que confia na pasta.
+
+Teste (modo rápido, sem abrir a sessão inteira):
 
 ```bat
-gh copilot suggest "listar os 5 maiores arquivos da pasta atual"
-gh copilot explain "ipconfig /flushdns"
+copilot -p "listar os 5 maiores arquivos da pasta atual"
+copilot -p "explicar o comando ipconfig /flushdns"
 ```
 
-> **Importante:** o Copilot no terminal exige uma **assinatura ativa do GitHub Copilot** na sua conta. Confirme que está funcionando com bastante antecedência, e tenha uma gravação de tela de reserva caso o Wi-Fi do evento falhe.
+Pra sair da sessão interativa: Ctrl+C.
+
+> **Importante:** a Copilot CLI funciona com qualquer plano do GitHub Copilot, inclusive o gratuito. Se der erro de acesso, ative um plano em github.com/settings/copilot. Confirme que está funcionando com bastante antecedência, e tenha uma gravação de tela de reserva caso o Wi-Fi do evento falhe.
 
 ## Checklist final de setup
 
 - [ ] Windows Terminal com fonte grande e tema de alto contraste
 - [ ] Clink instalado (teste o `Ctrl+R` no CMD)
-- [ ] GitHub CLI logado (`gh auth status` responde ok)
-- [ ] `gh copilot suggest` respondendo
+- [ ] Copilot CLI logado (rode `copilot` e faça `/login`)
+- [ ] `copilot -p "..."` respondendo
 - [ ] Notificações do Windows desligadas (Foco/Não perturbe)
 - [ ] Área de trabalho limpa
 - [ ] Gravações de reserva das demos que usam internet
